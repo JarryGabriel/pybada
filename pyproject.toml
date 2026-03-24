@@ -30,17 +30,17 @@ license = { text = "EUPL-1.2" }
 # linter, formatter, to build the docs, ..
 [project.optional-dependencies]
 dev = [
-  "sphinx-rtd-theme>=3.0.0",
-  "Sphinx>=7.0.0",
-  "pre-commit>=4.0.0",
-  "sphinx-gallery>=0.16.0",
-  "matplotlib>=3.8.0",
-  "folium>=0.15.0",
-  "pytest>=8.0.0",
-  "build>=1.0.0",
-  "twine>=5.0.0",
+  "sphinx-rtd-theme==3.1.0",
+  "Sphinx==9.1.0",
+  "pre-commit==4.5.1",
+  "sphinx-gallery==0.20.0",
+  "matplotlib==3.10.8",
+  "folium==0.20.0",
+  "pytest==9.0.2",
+  "build==1.4.0",
+  "twine==6.2.0",
   "readthedocs-sphinx-search>=0.3.2",
-  "ruff>=0.4.0",
+  "ruff==0.15.5",
   ]
 
 [project.urls]
@@ -50,7 +50,7 @@ dev = [
 docstring-code-format = true
 
 [tool.ruff]
-target-version = 'py311'
+target-version = 'py312'
 line-length = 79
 exclude = [
   ".git",
